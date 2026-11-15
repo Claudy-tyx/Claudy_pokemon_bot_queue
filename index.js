@@ -10942,6 +10942,7 @@ client.on(Events.InteractionCreate, async (interaction) => {
         });
       }
 
+      
       if (interaction.commandName === 'readiness') {
         if (!hasStaffRole(interaction.member)) {
           return interaction.reply({
@@ -10951,12 +10952,22 @@ client.on(Events.InteractionCreate, async (interaction) => {
         }
 
         const summary = getFinishedHistory(guild.id);
-        if (!summary || !Array.isArray(summary.holderIds) || !summary.holderIds.length) {
+
+        if (
+          !summary ||
+          !Array.isArray(summary.holderIds) ||
+          !summary.holderIds.length
+        ) {
           return interaction.reply({
             content: 'No finished round buyers found.',
             flags: EPHEMERAL,
           });
         }
+
+        // Acknowledge immediately to prevent Discord timeout.
+        await interaction.deferReply({
+          flags: EPHEMERAL,
+        });
 
         await sendReadinessPost(
           interaction.channel,
@@ -10972,11 +10983,11 @@ client.on(Events.InteractionCreate, async (interaction) => {
           'system'
         );
 
-        return interaction.reply({
+        return interaction.editReply({
           content: 'Readiness checker reposted.',
-          flags: EPHEMERAL,
         });
       }
+
 
       if (interaction.commandName === 'reservelist') {
         const summary = getFinishedHistory(guild.id);
