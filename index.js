@@ -182,7 +182,7 @@ const MONITORED_CHANNELS = [
 
 const EPHEMERAL = 64;
 
-const EVENT_QUEUE_ENABLED = true;
+const EVENT_QUEUE_ENABLED = false;
 
 // @Proud Amsterdammer Pyroar @Proud Paulistano Luxray @Proud New Yorker Braviary @Pride Flag Vivillon@Proud Taipeier Ursaring @Proud Sydneysider Komala
 const EVENT_SLOT_CONFIG = [
@@ -331,15 +331,7 @@ const FIXED_REMOVE_TAIL = [
   'Rare',
   'Regional',
   'Gmax',
-  'Paradox',
-  'oracle meowscarada',
-  'witch meowscarada',
-  'statue simipour',
-  'medusa simipour',
-  'enchanted applin',
-  'rotten applin',
-  'elixir reuniclus',
-  'cauldron reuniclus',
+  'Paradox'
 ];
 
 const ALL_FORM_POKEMON = new Set([
@@ -390,10 +382,6 @@ const ALL_FORM_POKEMON = new Set([
   'smeargle',
   'greedent',
   'tangrowth',
-  'simipour',
-  'reuniclus',
-  'applin',
-  'meowscarada',
 ]);
 
 const EEVEE_FAMILY = [
