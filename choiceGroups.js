@@ -183,6 +183,24 @@ const CHOICE_GROUPS = {
     'whirlipede',
   ],
 
+  thankful: [
+    'audino',
+    'blissey',
+    'chansey',
+    'delibird',
+    'drampa',
+    'goodra',
+    'indeedee',
+    'jigglypuff',
+    'igglybuff',
+    'kangaskhan',
+    'sunflora',
+    'togepi',
+    'togetic',
+    'togekiss',
+    'torchic',
+  ],
+
   chaching : [
     'absol',
     'audino',
