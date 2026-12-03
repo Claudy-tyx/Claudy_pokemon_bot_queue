@@ -47,6 +47,13 @@ const CHOICE_GROUP_RARES = {
     'silvally',
   ],
 
+  thankful: [
+    'arceus',
+    'jirachi',
+    'shaymin',
+    'hisuian goodra',
+  ],
+
   serp: [
     'zeraora',
     'tapu lele',
