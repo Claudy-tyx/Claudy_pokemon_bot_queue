@@ -184,37 +184,44 @@ const EPHEMERAL = 64;
 
 const EVENT_QUEUE_ENABLED = false;
 
-// @Proud Amsterdammer Pyroar @Proud Paulistano Luxray @Proud New Yorker Braviary @Pride Flag Vivillon@Proud Taipeier Ursaring @Proud Sydneysider Komala
 const EVENT_SLOT_CONFIG = [
   {
     key: 'event1',
-    label: 'Event Reuniclus',
-    fixedPokemon: 'Elixir Reuniclus, Cauldron Reuniclus',
+    label: 'Pottery Grimer',
+    fixedPokemon: 'Pottery Alolan Grimer',
     buyerRoleEnv: 'EVENT1_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
 
   {
     key: 'event2',
-    label: 'Event Meowscarada',
-    fixedPokemon: 'Oracle Meowscarada, Witch Meowscarada',
+    label: 'Knitting Spinarak',
+    fixedPokemon: 'Knitting Spinarak ft. Pincurchin',
     buyerRoleEnv: 'EVENT2_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
 
   {
     key: 'event3',
-    label: 'Event Simipour',
-    fixedPokemon: 'Medusa Simipour, Statue Simipour',
+    label: 'Clockwork Raticate',
+    fixedPokemon: 'Clockwork Alolan Raticate',
     buyerRoleEnv: 'EVENT3_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
 
   {
     key: 'event4',
-    label: 'Event Applin',
-    fixedPokemon: 'Enchanted Applin, Rotten Applin',
+    label: 'Woodworking Phantump',
+    fixedPokemon: 'Woodworking Phantump',
     buyerRoleEnv: 'EVENT4_BUYER_ROLE_ID',
+    maxPokemon: 2,
+  },
+
+  {
+    key: 'event5',
+    label: 'Origami Kartana',
+    fixedPokemon: 'Origami Kartana',
+    buyerRoleEnv: 'EVENT5_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
   // add event3 / event4 later if needed
@@ -452,6 +459,12 @@ const REGIONAL_FORM_BASE_POKEMON = new Set([
   'tauros',
   'snorlax',
   'ditto',
+  'Pottery Alolan Grimer',
+  'Knitting Spinarak ft. Pincurchin',
+  'Knitting Spinarak ft Pincurchin',
+  'Clockwork Alolan Raticate',
+  'Woodworking Phantump',
+  'Origami Kartana',
 ])
 
 const dbPath = process.env.DB_PATH || 'queue.db';
