@@ -182,46 +182,70 @@ const MONITORED_CHANNELS = [
 
 const EPHEMERAL = 64;
 
-const EVENT_QUEUE_ENABLED = false;
+const EVENT_QUEUE_ENABLED = true;
 
 const EVENT_SLOT_CONFIG = [
-  {
+    {
     key: 'event1',
-    label: 'Pottery Grimer',
-    fixedPokemon: 'Pottery Alolan Grimer',
+    label: 'Sparkler Hatterene',
+    fixedPokemon: 'Sparkler Hatterene',
     buyerRoleEnv: 'EVENT1_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
 
   {
     key: 'event2',
-    label: 'Knitting Spinarak',
-    fixedPokemon: 'Knitting Spinarak ft. Pincurchin',
+    label: 'Helper Morgrem',
+    fixedPokemon: 'Helper Morgrem',
     buyerRoleEnv: 'EVENT2_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
 
   {
     key: 'event3',
-    label: 'Clockwork Raticate',
-    fixedPokemon: 'Clockwork Alolan Raticate',
+    label: 'Ornament Pineco',
+    fixedPokemon: 'Ornament Pineco',
     buyerRoleEnv: 'EVENT3_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
 
   {
     key: 'event4',
-    label: 'Woodworking Phantump',
-    fixedPokemon: 'Woodworking Phantump',
+    label: 'Helper Munchlax',
+    fixedPokemon: 'Helper Munchlax',
     buyerRoleEnv: 'EVENT4_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
 
   {
     key: 'event5',
-    label: 'Origami Kartana',
-    fixedPokemon: 'Origami Kartana',
+    label: 'Ribbon Tarountula',
+    fixedPokemon: 'Ribbon Tarountula',
     buyerRoleEnv: 'EVENT5_BUYER_ROLE_ID',
+    maxPokemon: 2,
+  },
+
+  {
+    key: 'event6',
+    label: 'Angel Chimecho',
+    fixedPokemon: 'Angel Chimecho',
+    buyerRoleEnv: 'EVENT6_BUYER_ROLE_ID',
+    maxPokemon: 2,
+  },
+
+  {
+    key: 'event7',
+    label: 'Candygast',
+    fixedPokemon: 'Candygast',
+    buyerRoleEnv: 'EVENT7_BUYER_ROLE_ID',
+    maxPokemon: 2,
+  },
+
+  {
+    key: 'event8',
+    label: 'Santa Drampa',
+    fixedPokemon: 'Santa Drampa',
+    buyerRoleEnv: 'EVENT8_BUYER_ROLE_ID',
     maxPokemon: 2,
   },
   // add event3 / event4 later if needed
@@ -459,12 +483,14 @@ const REGIONAL_FORM_BASE_POKEMON = new Set([
   'tauros',
   'snorlax',
   'ditto',
-  'Pottery Alolan Grimer',
-  'Knitting Spinarak ft. Pincurchin',
-  'Knitting Spinarak ft Pincurchin',
-  'Clockwork Alolan Raticate',
-  'Woodworking Phantump',
-  'Origami Kartana',
+  'hatterene',
+  'morgrem',
+  'pineco',
+  'munchlax',
+  'tarountula',
+  'chimecho',
+  'drampa',
+  'sandygast',
 ])
 
 const dbPath = process.env.DB_PATH || 'queue.db';
