@@ -6864,22 +6864,30 @@ function buildButtons(guildId) {
     rows.push(row);
   }
 
-  // Row 3: reserves
-  rows.push(
-    new ActionRowBuilder().addComponents(
-      new ButtonBuilder()
-        .setCustomId(`claimres:${guildId}:single`)
-        .setLabel('Single Reserve')
-        .setStyle(ButtonStyle.Success)
-        .setDisabled(areAllSlotsFilled(guildId, SINGLE_RES_SLOT_KEYS)),
+    // Row 3: reserves + org + reserver
+  const reserveRow = new ActionRowBuilder().addComponents(
+    new ButtonBuilder()
+      .setCustomId(`claimres:${guildId}:single`)
+      .setLabel('Single Reserve')
+      .setStyle(ButtonStyle.Success)
+      .setDisabled(areAllSlotsFilled(guildId, SINGLE_RES_SLOT_KEYS)),
 
-      new ButtonBuilder()
-        .setCustomId(`claimres:${guildId}:double`)
-        .setLabel('Double Reserve')
-        .setStyle(ButtonStyle.Success)
-        .setDisabled(areAllSlotsFilled(guildId, DOUBLE_RES_SLOT_KEYS))
-    )
+    new ButtonBuilder()
+      .setCustomId(`claimres:${guildId}:double`)
+      .setLabel('Double Reserve')
+      .setStyle(ButtonStyle.Success)
+      .setDisabled(areAllSlotsFilled(guildId, DOUBLE_RES_SLOT_KEYS))
   );
+
+  if (orgSlot) {
+    reserveRow.addComponents(makeClaimButton(orgSlot));
+  }
+
+  if (reserverSlot) {
+    reserveRow.addComponents(makeClaimButton(reserverSlot));
+  }
+
+  rows.push(reserveRow);
 
   // Row 4: first five event slots
   if (eventSlots.length) {
@@ -6897,14 +6905,6 @@ function buildButtons(guildId) {
 
   for (const slot of eventSlots.slice(5)) {
     bottomRow.addComponents(makeClaimButton(slot));
-  }
-
-  if (orgSlot) {
-    bottomRow.addComponents(makeClaimButton(orgSlot));
-  }
-
-  if (reserverSlot) {
-    bottomRow.addComponents(makeClaimButton(reserverSlot));
   }
 
   bottomRow.addComponents(
